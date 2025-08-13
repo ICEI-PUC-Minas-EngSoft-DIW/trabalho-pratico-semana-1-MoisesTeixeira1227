@@ -2,15 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:git add
+Nome: Moisés Carvalho Alves Teixeira
+Matricula: 900752
 
 ## Tela de inspeção com navegador
-
+   ![print inspecção do navegador](images/print%20inspeção%20navegador.png)
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
 
 ## Tela de projeto no Replit
-
+   ![print da tela do projeto replit](images/print%20projeto%20replit.png)
+   ![print do resultado projeto replit](images/print%20projeto%20replit%20(2).png)
 `<Coloque aqui o print da tela do projeto no Replit>`
 
 
